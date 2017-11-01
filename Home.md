@@ -1,20 +1,3 @@
-<div align="center" style="margin-bottom: 30px;">
-<img src="https://raw.githubusercontent.com/a-jie/angular-infinite-list/master/imgs/logo.png" width="200"/>
-</div>
-
-# 
-> A tiny but mighty 3k list virtualization library for angular, with zero dependencies 💪
-
-* **Tiny & dependency free** – Only 3kb gzipped
-* **Render millions of items**, without breaking a sweat
-* **Scroll to index** or **set the initial scroll offset**
-* **Supports fixed** or **variable** heights/widths
-* **Vertical** or **Horizontal** lists
-
-This library is transplanted from [react-tiny-virtual-list](https://github.com/clauderic/react-tiny-virtual-list) and [react-virtualized](https://github.com/bvaughn/react-virtualized/).   
-
-Check out the [demo](https://a-jie.github.io/angular-infinite-list) for some examples.
-
 Getting Started
 ---------------
 
@@ -123,13 +106,3 @@ export interface IILEvent {
     stop?: number
 }
 ```
-
-## Reporting Issues
-Found an issue? Please [report it](https://github.com/a-jie/angular-infinite-list/issues) along with any relevant details to reproduce it.
-
-## Acknowledgments
-This library is transplanted from [react-tiny-virtual-list](https://github.com/clauderic/react-tiny-virtual-list) and [react-virtualized](https://github.com/bvaughn/react-virtualized/). 
-Thanks for the great works of author [Claudéric Demers](https://twitter.com/clauderic_d) ❤️
-
-## License
- is available under the MIT License.
